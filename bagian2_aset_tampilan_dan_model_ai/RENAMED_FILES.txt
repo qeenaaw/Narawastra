@@ -1,0 +1,7 @@
+﻿File berikut di-rename karena Windows tidak membedakan huruf besar/kecil.
+Format: nama_di_folder  =>  nama_asli_di_APK
+
+res/9n__dup.9.png  =>  res/9n.9.png
+res/gt__dup.9.png  =>  res/gt.9.png
+res/qz__dup.xml  =>  res/qz.xml
+res/yg__dup.9.png  =>  res/yg.9.png
